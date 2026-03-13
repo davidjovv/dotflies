@@ -1,0 +1,63 @@
+* {
+    bg: rgba(17, 17, 27, 70%);
+    bg-input: rgba(49, 50, 68, 60%);
+    fg: #cdd6f4;
+    accent: #89b4fa;
+    border-color: rgba(89, 180, 250, 80%);
+    muted: #6c7086;
+
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    background-color: @bg;
+    border: 1px;
+    border-color: @border-color;
+    border-radius: 0;
+    width: 600px;
+}
+
+mainbox {
+    spacing: 0;
+    children: [inputbar, listview];
+}
+
+inputbar {
+    background-color: @bg-input;
+    padding: 8px 12px;
+    margin: 8px;
+    spacing: 8px;
+    children: [entry];
+}
+
+entry {
+    placeholder: "";
+    text-color: @fg;
+}
+
+listview {
+    lines: 5;
+    fixed-height: false;
+    margin: 0 8px 8px 8px;
+    spacing: 0;
+    require-input: true;
+}
+
+element {
+    padding: 6px 10px;
+    spacing: 10px;
+}
+
+element-icon {
+    size: 20px;
+}
+
+element-text {
+    vertical-align: 0.5;
+}
+
+element selected {
+    background-color: rgba(137, 180, 250, 15%);
+    text-color: @accent;
+}

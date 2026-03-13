@@ -1,0 +1,10 @@
+configuration {
+    show-icons: true;
+    font: "JetBrains Mono 13";
+    drun-display-format: "{name}";
+    matching: "fuzzy";
+    sort: true;
+    sorting-method: "fzf";
+}
+
+@theme "theme"

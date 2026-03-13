@@ -1,0 +1,93 @@
+* {
+    font-family: "JetBrains Mono", "Noto Sans Mono", monospace;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(17, 17, 27, 0.7);
+    color: #cdd6f4;
+}
+
+#workspaces,
+#clock,
+#language,
+#tray,
+#bluetooth,
+#network,
+#wireplumber,
+#custom-power {
+    padding: 0 10px;
+    margin: 4px 2px;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    color: #6c7086;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+#workspaces button.active {
+    color: #89b4fa;
+}
+
+#workspaces button:hover {
+    background: rgba(137, 180, 250, 0.15);
+    color: #89b4fa;
+}
+
+#clock {
+    color: #cdd6f4;
+    font-weight: bold;
+}
+
+#bluetooth,
+#network,
+#wireplumber,
+#custom-power {
+    border-left: 1px solid rgba(108, 112, 134, 0.4);
+}
+
+#bluetooth {
+    color: #89b4fa;
+}
+
+#bluetooth.disabled {
+    color: #6c7086;
+}
+
+#network {
+    color: #a6e3a1;
+}
+
+#network.disconnected {
+    color: #6c7086;
+}
+
+#wireplumber {
+    color: #f9e2af;
+}
+
+#wireplumber.muted {
+    color: #6c7086;
+}
+
+#custom-power {
+    color: #f38ba8;
+    padding-right: 14px;
+}
+
+#language {
+    color: #cba6f7;
+    border-right: 1px solid rgba(108, 112, 134, 0.4);
+}
+
+#tray {
+    border-right: 1px solid rgba(108, 112, 134, 0.4);
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
