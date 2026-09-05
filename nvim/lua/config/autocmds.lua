@@ -1,0 +1,6 @@
+-- Autocmds are automatically loaded on the VeryLazy event
+-- Default LazyVim autocmds: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/autocmds.lua
+--
+-- The old lua/core/autocmds.lua was a verbatim copy of the LazyVim defaults
+-- (checktime, highlight yank, resize splits, last loc, close with q, wrap+spell,
+-- auto create dir), so nothing needs to be repeated here.
