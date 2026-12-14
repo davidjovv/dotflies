@@ -1,9 +1,9 @@
 * {
-    bg: rgba(17, 17, 27, 70%);
-    bg-input: rgba(49, 50, 68, 60%);
+    bg: rgba(30, 30, 46, 55%);
+    bg-input: rgba(49, 50, 68, 45%);
     fg: #cdd6f4;
     accent: #89b4fa;
-    border-color: rgba(89, 180, 250, 80%);
+    border-color: rgba(137, 180, 250, 80%);
     muted: #6c7086;
 
     background-color: transparent;
